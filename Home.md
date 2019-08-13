@@ -1,7 +1,7 @@
-Welcome to the IdratherActivity1 wiki!
+Welcome to the Idrather{bla}Activity1 [bla]wiki!
+IdratherTest something else!
 
-# surfreport/{beachId}
-
+# surfreport[testing_bla]/{beachId}
 Returns information about surfing conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
 
 `{beachId}` refers to the ID for the beach you want to look up. All Beach ID codes are available from our site.
@@ -122,6 +122,3 @@ In the request, you submit the authorization through a query string URL. The end
 For demonstration purposes, the response is assigned to the `response` argument of the `done` method, and then written out to the `surfheight` tag on the page.
 
 We're just getting the surf height, but there's a lot of other data you could choose to display.
-
-
-
