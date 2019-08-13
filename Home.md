@@ -1,12 +1,16 @@
 Welcome to the IdratherActivity1 wiki!
+
 IdratherTest something else!
 
-## Testing
+## NewSection
+No problems!
 
-# surfreport[test]/{beachId}
-Returns information about surfing conditions at a specific beach ID, including the surf height, water temperature, tide, wind, and fire. Also this item provides an overall recommendation about whether to go surfing, but nothing else.
+# surfreport/{beachId}
+Returns information about surfing conditions at a specific beach identity (ID), including the surf height, water temperature, tide, earth, wind, and fire. This is an additional sentence, which also provides an overall recommendation about whether to go surfing.
 
-`{beachId}` refers to the ID for the beach you want to look up. All Beach ID codes are not available from this site.
+`{beachId}` refers to the ID for the beach you want to look up. All Beach ID codes are available from this site.
+IdratherTest something else!
+
 
 ## Endpoint definition
 
